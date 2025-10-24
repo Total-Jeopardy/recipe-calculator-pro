@@ -3,11 +3,11 @@
 <plist version="1.0">
 	<dict>
 		<key>NSFaceIDUsageDescription</key>
-		<string>JuiceMix Calculator uses Face ID for secure authentication to protect your formula data.</string>
+		<string>Recipe Calculator Pro uses Face ID for secure authentication to protect your recipe data.</string>
 		<key>CFBundleDevelopmentRegion</key>
 		<string>$(DEVELOPMENT_LANGUAGE)</string>
 		<key>CFBundleDisplayName</key>
-		<string>JuiceMix Calculator</string>
+		<string>Recipe Calculator Pro</string>
 		<key>CFBundleExecutable</key>
 		<string>$(EXECUTABLE_NAME)</string>
 		<key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
 		<key>CFBundleInfoDictionaryVersion</key>
 		<string>6.0</string>
 		<key>CFBundleName</key>
-		<string>JuiceMix Calculator</string>
+		<string>Recipe Calculator Pro</string>
 		<key>CFBundlePackageType</key>
 		<string>APPL</string>
 		<key>CFBundleShortVersionString</key>

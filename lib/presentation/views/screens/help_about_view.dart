@@ -26,7 +26,7 @@ class HelpAboutView extends ConsumerWidget {
               context,
               "How to Calculate Recipes",
               [
-                "1. Select a flavor (CROWN, BLUSH, or GOLD RUSH) from the home screen",
+                "1. Select a recipe (Classic Smoothie, Energy Boost, or Tropical Blend) from the home screen",
                 "2. Enter the main fruit volume in liters",
                 "3. The app automatically calculates required sweetener volumes",
                 "4. Adjust volumes if needed based on fruit sweetness",
@@ -98,7 +98,7 @@ class HelpAboutView extends ConsumerWidget {
             ),
             const SizedBox(height: kDefaultPadding),
             Text(
-              "JuiceMix Ratio Calculator",
+              "Recipe Calculator Pro",
               style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                 fontWeight: FontWeight.bold,
                 color: kPrimaryColor,
@@ -107,7 +107,7 @@ class HelpAboutView extends ConsumerWidget {
             ),
             const SizedBox(height: 8),
             Text(
-              "Professional juice production management",
+              "Professional recipe management and calculation",
               style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                 color: Theme.of(context).textTheme.bodyLarge?.color?.withOpacity(0.7),
               ),
@@ -210,7 +210,7 @@ class HelpAboutView extends ConsumerWidget {
               ),
             ),
             const SizedBox(height: kDefaultPadding),
-            _buildInfoRow(context, "Developer", "JuiceMix Team"),
+            _buildInfoRow(context, "Developer", "Recipe Calculator Team"),
             _buildInfoRow(context, "Platform", "Flutter"),
             _buildInfoRow(context, "Database", "SQLite (Offline)"),
             _buildInfoRow(context, "Security", "PIN + Biometric"),
@@ -224,8 +224,8 @@ class HelpAboutView extends ConsumerWidget {
                 borderRadius: BorderRadius.circular(kDefaultRadius),
               ),
               child: Text(
-                "© 2024 JuiceMix Ratio Calculator. All rights reserved.\n\n"
-                "This app is designed for professional juice production management. "
+                "© 2024 Recipe Calculator Pro. All rights reserved.\n\n"
+                "This app is designed for professional recipe management and calculation. "
                 "Keep your recipes secure and maintain consistent quality across all batches.",
                 style: Theme.of(context).textTheme.bodySmall,
                 textAlign: TextAlign.center,

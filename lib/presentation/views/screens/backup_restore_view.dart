@@ -282,7 +282,7 @@ class _BackupRestoreViewState extends ConsumerState<BackupRestoreView> {
           .replaceAll(':', '-')
           .split('.')[0];
       final backupFile = File(
-        '${backupDir.path}/juicemix_backup_$timestamp.json',
+        '${backupDir.path}/recipe_calculator_backup_$timestamp.json',
       );
 
       // TODO: Implement actual backup logic

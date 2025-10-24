@@ -105,7 +105,7 @@ class _ProductManagerViewState extends ConsumerState<ProductManagerView> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              "Manage Juice Flavors",
+              "Manage Recipe Flavors",
               style: Theme.of(
                 context,
               ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
@@ -188,7 +188,7 @@ class _ProductManagerViewState extends ConsumerState<ProductManagerView> {
             ),
             const SizedBox(height: kDefaultPadding),
             Text(
-              "Select which fruits are available for juice recipes:",
+              "Select which ingredients are available for recipes:",
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                 color: Theme.of(
                   context,

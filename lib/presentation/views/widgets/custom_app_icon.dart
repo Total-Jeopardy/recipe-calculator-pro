@@ -38,7 +38,7 @@ class CustomAppIcon extends StatelessWidget {
       ),
       child: Stack(
         children: [
-          // Background juice droplets
+          // Background recipe elements
           Positioned(
             top: size * 0.1,
             left: size * 0.15,
@@ -55,7 +55,7 @@ class CustomAppIcon extends StatelessWidget {
             child: _buildDroplet(size * 0.1, kGoldRushColor),
           ),
           
-          // Main juice bottle/glass
+          // Main recipe calculator
           Center(
             child: Container(
               width: size * 0.4,
@@ -71,7 +71,7 @@ class CustomAppIcon extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  // Juice level indicators
+                  // Recipe level indicators
                   Container(
                     width: size * 0.25,
                     height: size * 0.08,
@@ -110,7 +110,7 @@ class CustomAppIcon extends StatelessWidget {
               left: 0,
               right: 0,
               child: Text(
-                'JuiceMix',
+                'RecipeCalc',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: kPrimaryColor,

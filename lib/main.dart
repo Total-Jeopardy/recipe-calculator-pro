@@ -33,7 +33,7 @@ Future<void> main() async {
     runApp(
       ProviderScope(
         overrides: [databaseProvider.overrideWithValue(database)],
-        child: JuiceMixApp(
+        child: RecipeCalculatorApp(
           securityService: securityService,
           sessionManager: sessionManager,
         ),
@@ -43,7 +43,7 @@ Future<void> main() async {
     print('Failed to initialize database: $e');
     // Still run the app, but with error handling
     runApp(
-      JuiceMixApp(
+      RecipeCalculatorApp(
         securityService: securityService,
         sessionManager: sessionManager,
       ),
@@ -51,11 +51,11 @@ Future<void> main() async {
   }
 }
 
-class JuiceMixApp extends StatelessWidget {
+class RecipeCalculatorApp extends StatelessWidget {
   final SecurityService? securityService;
   final SessionManager? sessionManager;
   
-  const JuiceMixApp({
+  const RecipeCalculatorApp({
     super.key,
     this.securityService,
     this.sessionManager,

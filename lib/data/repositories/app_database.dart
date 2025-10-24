@@ -306,7 +306,7 @@ class AppDatabase extends _$AppDatabase {
 QueryExecutor _openConnection() {
   return LazyDatabase(() async {
     final dir = await getApplicationDocumentsDirectory();
-    final file = File('${dir.path}/juicemix_db.sqlite');
+    final file = File('${dir.path}/recipe_calculator_db.sqlite');
     return NativeDatabase(file);
   });
 }

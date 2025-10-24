@@ -9,7 +9,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
 class SecurityService {
-  static const String _storageKey = 'juice_mix_secure_key';
+  static const String _storageKey = 'recipe_calculator_secure_key';
   static const String _deviceIdKey = 'device_id';
   static const String _appVersionKey = 'app_version';
   static const String _lastAccessKey = 'last_access';
