@@ -65,7 +65,7 @@ class JuiceMixApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'JuixNa - Premium Juice Solutions',
+      title: 'Recipe Calculator Pro',
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: ThemeMode.system, // Support both light and dark mode

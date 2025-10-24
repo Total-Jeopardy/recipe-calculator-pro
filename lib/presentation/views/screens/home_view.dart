@@ -29,7 +29,7 @@ class HomeView extends ConsumerWidget {
           },
         ),
         title: Text(
-          "JuixNa - Select Flavor",
+          "Recipe Calculator Pro - Select Recipe",
           style: Theme.of(context).textTheme.titleMedium?.copyWith(
             fontWeight: FontWeight.w600,
           ),

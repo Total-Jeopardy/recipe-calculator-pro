@@ -7,7 +7,7 @@ class AuthService {
   final SecurityService _securityService = SecurityService();
   
   static const String _pinKey = 'user_pin';
-  static const String _defaultPin = '080709'; // Default 6-digit PIN for first-time users
+  static const String _defaultPin = '123456'; // Default 6-digit PIN for first-time users
   static const String _attemptsKey = 'auth_attempts';
   static const String _lockoutKey = 'auth_lockout_until';
   static const int _maxAttempts = 3;

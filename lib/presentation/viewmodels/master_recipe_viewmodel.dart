@@ -75,12 +75,12 @@ class MasterRecipeViewModel extends StateNotifier<MasterRecipeState> {
 
   Map<String, double>? _getDefaultRatiosFor(String flavorName) {
     switch (flavorName) {
-      case "CROWN":
-        return {"banana": 0.105, "date": 0.026, "ginger": 0.010};
-      case "BLUSH":
-        return {"beetroot": 0.050, "date": 0.067, "ginger": 0.025};
-      case "GOLD RUSH":
-        return {"date": 0.067, "ginger": 0.033};
+      case "CLASSIC SMOOTHIE":
+        return {"strawberry": 0.4, "banana": 0.3, "yogurt": 0.2, "honey": 0.1};
+      case "ENERGY BOOST":
+        return {"orange": 0.5, "carrot": 0.3, "ginger": 0.1, "lemon": 0.1};
+      case "TROPICAL BLEND":
+        return {"mango": 0.4, "pineapple": 0.4, "coconut": 0.2};
       default:
         return null;
     }

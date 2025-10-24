@@ -19,7 +19,7 @@ class SettingsView extends ConsumerWidget {
     final settingsNotifier = ref.read(settingsViewModelProvider.notifier);
 
     return Scaffold(
-      appBar: AppBar(title: const Text("JuixNa Settings"), centerTitle: true),
+      appBar: AppBar(title: const Text("Recipe Calculator Settings"), centerTitle: true),
       body: settingsState.isLoading
           ? const Center(child: CircularProgressIndicator())
           : settingsState.error != null

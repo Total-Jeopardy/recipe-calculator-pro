@@ -140,16 +140,16 @@ class AppDatabase extends _$AppDatabase {
     await batch((b) {
       b.insertAll(recipes, [
         RecipesCompanion.insert(
-          flavorName: "CROWN",
-          ratios: Value({"banana": 0.105, "date": 0.026, "ginger": 0.010}),
+          flavorName: "CLASSIC SMOOTHIE",
+          ratios: Value({"strawberry": 0.4, "banana": 0.3, "yogurt": 0.2, "honey": 0.1}),
         ),
         RecipesCompanion.insert(
-          flavorName: "BLUSH",
-          ratios: Value({"beetroot": 0.050, "date": 0.067, "ginger": 0.025}),
+          flavorName: "ENERGY BOOST",
+          ratios: Value({"orange": 0.5, "carrot": 0.3, "ginger": 0.1, "lemon": 0.1}),
         ),
         RecipesCompanion.insert(
-          flavorName: "GOLD RUSH",
-          ratios: Value({"date": 0.067, "ginger": 0.033}),
+          flavorName: "TROPICAL BLEND",
+          ratios: Value({"mango": 0.4, "pineapple": 0.4, "coconut": 0.2}),
         ),
       ], mode: InsertMode.insertOrIgnore);
     });

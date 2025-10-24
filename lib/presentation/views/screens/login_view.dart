@@ -138,7 +138,7 @@ class _LoginViewState extends ConsumerState<LoginView> {
                               ],
                             ),
                             child: const Icon(
-                              Icons.local_drink,
+                              Icons.calculate,
                               color: Colors.white,
                               size: 40,
                             ),
@@ -146,7 +146,7 @@ class _LoginViewState extends ConsumerState<LoginView> {
                           SizedBox(height: isSmallScreen ? 16 : 24),
                           // App Title
                           Text(
-                            "JuixNa",
+                            "Recipe Calculator Pro",
                             style: Theme.of(context).textTheme.headlineLarge?.copyWith(
                               fontWeight: FontWeight.bold,
                               color: kPrimaryColor,
@@ -156,7 +156,7 @@ class _LoginViewState extends ConsumerState<LoginView> {
                           ),
                           SizedBox(height: isSmallScreen ? 4 : 8),
                           Text(
-                            "Premium Juice Solutions",
+                            "Professional Recipe Management",
                             style: Theme.of(context).textTheme.titleMedium?.copyWith(
                               color: Theme.of(context).textTheme.bodySmall?.color,
                               fontWeight: FontWeight.w500,
@@ -253,7 +253,7 @@ class _LoginViewState extends ConsumerState<LoginView> {
                             onPressed: () {
                               ScaffoldMessenger.of(context).showSnackBar(
                                 const SnackBar(
-                                  content: Text("Default PIN: 080709. You can change this in settings after logging in."),
+                                  content: Text("Default PIN: 123456. You can change this in settings after logging in."),
                                   duration: Duration(seconds: 4),
                                 ),
                               );

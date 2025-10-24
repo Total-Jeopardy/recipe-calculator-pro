@@ -27,22 +27,22 @@ class HomeViewModel extends StateNotifier<List<Flavor>> {
     // 2. Updated list with correct icons and gradient colors
     state = [
       Flavor(
-        name: "CROWN",
-        icon: kCrownIcon, // From constants.dart
-        startColor: kCrownGradientStart, // From constants.dart
-        endColor: kCrownGradientEnd, // From constants.dart
+        name: "CLASSIC SMOOTHIE",
+        icon: Icons.local_drink, // Generic smoothie icon
+        startColor: Colors.pink.shade300, // Pink gradient
+        endColor: Colors.pink.shade600,
       ),
       Flavor(
-        name: "BLUSH",
-        icon: kBlushIcon, // From constants.dart
-        startColor: kBlushGradientStart, // From constants.dart
-        endColor: kBlushGradientEnd, // From constants.dart
+        name: "ENERGY BOOST",
+        icon: Icons.bolt, // Energy/lightning icon
+        startColor: Colors.orange.shade300, // Orange gradient
+        endColor: Colors.orange.shade600,
       ),
       Flavor(
-        name: "GOLD RUSH",
-        icon: kGoldRushIcon, // From constants.dart
-        startColor: kGoldRushGradientStart, // From constants.dart
-        endColor: kGoldRushGradientEnd, // From constants.dart
+        name: "TROPICAL BLEND",
+        icon: Icons.wb_sunny, // Sun/tropical icon
+        startColor: Colors.yellow.shade300, // Yellow gradient
+        endColor: Colors.orange.shade500,
       ),
     ];
   }
